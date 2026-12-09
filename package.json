@@ -1,0 +1,28 @@
+{
+  "name": "etsy-kdp-pod-toolkit",
+  "version": "1.0.0",
+  "description": "Zero-dependency JavaScript utilities for Etsy 15% Offsite Ads break-even pricing, binary PNG 300-DPI pHYs metadata injection, and Amazon KDP full-bleed & spine calculations.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "etsy",
+    "print-on-demand",
+    "printify",
+    "printful",
+    "300-dpi",
+    "png-phys",
+    "amazon-kdp",
+    "kdp-bleed",
+    "kdp-spine-calculator",
+    "offsite-ads"
+  ],
+  "homepage": "https://podprofit.tryouraitools.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaomo945/etsy-kdp-pod-toolkit.git"
+  },
+  "license": "MIT"
+}
