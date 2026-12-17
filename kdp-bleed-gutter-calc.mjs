@@ -1,6 +1,6 @@
 /**
  * Official Amazon KDP Full-Bleed (+0.125" x 0.25") & Spine Width Calculator
- * Full Offline PDF Auto-Fixer Web App & Extension: https://kdp.useaitools.net/
+ * Browser POD & KDP Print Sizing Studio: https://tryouraitools.com/tools/printratiokit/
  */
 export function calcKdpSpecs({ trimWidthIn = 6, trimHeightIn = 9, pageCount = 120, paper = 'white', bleed = true } = {}) {
   const spinePerPage = paper === 'cream' ? 0.0025 : paper === 'color' ? 0.002347 : 0.002252;
